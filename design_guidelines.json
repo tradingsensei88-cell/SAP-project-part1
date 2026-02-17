@@ -1,0 +1,165 @@
+{
+  "project_name": "Orbital Learning Platform",
+  "design_philosophy": {
+    "identity": "The Anti-Gravity Campus",
+    "core_principles": [
+      "Depth over Flatness: Use z-index, shadows, and blurs to create a 3D environment.",
+      "Glassmorphism 2.0: High blur, noise textures, and 'tracing beam' borders.",
+      "Motion is Meaning: Everything must float, drift, or react. No static elements.",
+      "Futuristic Typography: Geometric headers (Outfit) vs. Humanist body (Manrope)."
+    ],
+    "emotional_tone": "Intellectual, Kinetic, Premium, Boundless"
+  },
+  "typography": {
+    "font_family": {
+      "headings": ["Outfit", "sans-serif"],
+      "body": ["Manrope", "sans-serif"],
+      "code": ["JetBrains Mono", "monospace"]
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl font-bold tracking-tight leading-none",
+      "h2": "text-4xl md:text-5xl font-semibold tracking-tight",
+      "h3": "text-2xl md:text-3xl font-medium tracking-normal",
+      "body_lg": "text-lg leading-relaxed text-muted-foreground",
+      "body_sm": "text-sm leading-relaxed text-muted-foreground"
+    },
+    "rules": [
+      "NEVER use Inter for headings.",
+      "Use 'tracking-tighter' for all headings larger than 32px.",
+      "Use 'tracking-wide' for all overlines/labels (uppercase)."
+    ]
+  },
+  "colors": {
+    "theme_strategy": "dual_mode",
+    "palettes": {
+      "dark": {
+        "background": "#030014",
+        "surface": "#0F0B1E",
+        "border": "rgba(255, 255, 255, 0.1)",
+        "primary": "#7000FF",
+        "secondary": "#00F0FF",
+        "accent": "#FF0080",
+        "text_primary": "#FFFFFF",
+        "text_secondary": "#94A3B8"
+      },
+      "light": {
+        "background": "#FFFFFF",
+        "surface": "#F5F5F7",
+        "border": "rgba(0, 0, 0, 0.08)",
+        "primary": "#5E17EB",
+        "secondary": "#007AFF",
+        "accent": "#FF2D55",
+        "text_primary": "#0F172A",
+        "text_secondary": "#64748B"
+      }
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at 50% 50%, rgba(112, 0, 255, 0.15), transparent 70%)",
+      "glass_surface": "linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.00) 100%)",
+      "tracing_beam": "linear-gradient(90deg, transparent, #00F0FF, transparent)"
+    },
+    "forbidden_colors": ["#1B93A4", "#7351B7", "#000000", "#808080"]
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "default": "backdrop-blur-xl bg-background/60 border border-white/10 shadow-2xl",
+      "heavy": "backdrop-blur-2xl bg-background/80 border border-white/5",
+      "hover": "hover:bg-white/5 transition-colors duration-300"
+    },
+    "borders": {
+      "tracing_beam": "Use framer-motion to animate a gradient border around active cards.",
+      "subtle": "border border-border/40"
+    },
+    "shadows": {
+      "glow": "0 0 40px -10px rgba(112, 0, 255, 0.3)",
+      "float": "0 20px 40px -10px rgba(0,0,0,0.3)"
+    },
+    "textures": {
+      "noise": "url('/assets/noise.png') opacity-5 mix-blend-overlay"
+    }
+  },
+  "layout_strategies": {
+    "landing_page": {
+      "type": "Parallax Scroller",
+      "structure": [
+        "Hero: Full-screen 3D abstract element (Spline/R3F) + Floating Glass Cards.",
+        "Features: Zig-zag layout with 'tracing beam' connecting lines.",
+        "Courses: Horizontal scroll 'Space Station' dock.",
+        "Pricing: Holographic glass cards."
+      ]
+    },
+    "dashboard": {
+      "type": "Bento Grid (Mode B - High Density)",
+      "grid_rules": "grid grid-cols-1 md:grid-cols-4 gap-6",
+      "spacing": "p-6 or p-8 for containers",
+      "containers": "Rounded-2xl (approx 24px) for organic feel."
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary hover:bg-primary/90 text-white rounded-full px-8 py-3 font-medium transition-all hover:scale-105 shadow-[0_0_20px_rgba(112,0,255,0.4)]",
+      "secondary": "bg-transparent border border-primary/50 text-primary hover:bg-primary/10 rounded-full px-8 py-3",
+      "ghost": "hover:bg-accent/10 text-accent-foreground"
+    },
+    "cards": {
+      "glass": "relative overflow-hidden rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md p-6 transition-all hover:-translate-y-1 hover:border-primary/30 hover:shadow-2xl hover:shadow-primary/10",
+      "solid": "bg-card border border-border rounded-xl p-6 shadow-sm"
+    },
+    "inputs": {
+      "style": "bg-background/50 border-border focus:border-primary focus:ring-1 focus:ring-primary rounded-lg h-12 px-4 backdrop-blur-sm"
+    },
+    "charts": {
+      "library": "Recharts",
+      "style": "Use thin strokes (strokeWidth={2}), gradient fills (opacity 0.2 to 0), and hide grid lines for a cleaner look."
+    }
+  },
+  "media": {
+    "image_style": "Rounded-xl, subtle inner border (ring-1 ring-white/10), optional float animation.",
+    "assets": {
+      "hero_3d": "https://images.unsplash.com/photo-1746796451196-5225bdcf3955",
+      "abstract_shapes": [
+        "https://images.unsplash.com/photo-1768212561364-bedf52776510",
+        "https://images.unsplash.com/photo-1642796711067-64e161c2c7cd"
+      ],
+      "students": [
+        "https://images.unsplash.com/photo-1751475252288-f0fe284442da",
+        "https://images.unsplash.com/photo-1729314034609-3992728d74a5"
+      ],
+      "thumbnails": {
+        "coding": "https://images.unsplash.com/photo-1675627451054-99b6c760b6d2",
+        "business": "https://images.unsplash.com/photo-1751052854133-bb0aa7cd98ef",
+        "tech": "https://images.unsplash.com/photo-1684415537238-431c0ab50412"
+      }
+    }
+  },
+  "accessibility": {
+    "contrast": "Ensure text-to-background contrast ratio of at least 4.5:1.",
+    "motion": "Respect 'prefers-reduced-motion'.",
+    "testing": "All interactive elements MUST have 'data-testid' attribute (e.g., data-testid='login-btn')."
+  },
+  "tech_stack_specifics": {
+    "framework": "React 19 (JS)",
+    "styling": "Tailwind CSS + Tailwind Animate",
+    "icons": "Lucide React",
+    "state": "React Context / Hooks",
+    "router": "React Router Dom v7"
+  },
+  "instructions_to_main_agent": [
+    "Follow the 'E1' persona: Be bold, anti-generic, and detail-oriented.",
+    "Use 'Outfit' font for all headings. Import it from Google Fonts.",
+    "Implement the Dark/Light mode toggle immediately.",
+    "Use the provided image URLs. Do not placeholders.",
+    "For the Landing Page, implement a Parallax effect using framer-motion or simple CSS perspective.",
+    "Ensure all Dashboards use the 'Bento Grid' layout strategy.",
+    "Use Sonner for toasts.",
+    "NEVER use default browser scrollbars. Custom thin scrollbar required.",
+    "Add 'data-testid' to every button, input, and link."
+  ],
+  "universal_guidelines": [
+    "Don't make generic centered layouts.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable."
+  ]
+}
